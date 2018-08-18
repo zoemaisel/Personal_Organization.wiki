@@ -1,0 +1,2 @@
+- "I love and support you"
+- "My love for whom I yearn"
